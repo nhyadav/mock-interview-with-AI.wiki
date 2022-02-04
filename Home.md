@@ -1,0 +1,4 @@
+# Welcome to the AI Recruiter
+***
+Today many applicants apply for a specific job. But recruiter will hire only a small number of people. Before hiring the big problem is how to identify the applicant resumes, manually it will consume more time and money that why recruiters used an applicant tracking system that will perform screening on all resumes in a short time. But it totally depends upon the recruiter, which type of resume content will prefer more for opening jobs. Every recruiter has its own keywords for hiring applicants, it is not simple for applicants they can create a resume that got shortlisted in any specific jobs. It's a complex job for the applicant, and every recruiter has its own applicant tracking system.  That's why this web project will provide a platform where the applicant can test themselves resume for shortlisted and participate in a mock interview with an AI bot. The project will return the scoreboard of applicants with proper reports.
+
